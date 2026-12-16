@@ -1,0 +1,6 @@
+{
+  "name": "EduPulse",
+  "description": "Role-based student results and academic analytics portal powered by Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

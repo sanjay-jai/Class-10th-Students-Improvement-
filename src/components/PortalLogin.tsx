@@ -207,12 +207,12 @@ export function PortalLogin({ metaError, onLoginSuccess }: PortalLoginProps) {
               <h1 className="text-xl sm:text-[22px] font-bold tracking-tight text-white drop-shadow-sm">
                 Thoothukudi District Administration
               </h1>
-              <p className="text-[11px] font-semibold tracking-[0.16em] text-amber-300 mt-1.5 uppercase">
-                Student Result &amp; Analytics Portal
+              <p className="text-xs font-bold text-amber-300 mt-1.5">
+                தொடர்ந்து படி தூத்துக்குடி
               </p>
               <div className="mt-2 inline-flex items-center gap-1.5 px-3 py-0.5 rounded-md bg-white/10 border border-white/15 text-[11px] text-sky-100">
                 <Sparkles className="w-3 h-3 text-amber-300" />
-                <span>Academic Assessment — 2026</span>
+                <span>Student Result &amp; Analytics Portal</span>
               </div>
             </div>
           </div>

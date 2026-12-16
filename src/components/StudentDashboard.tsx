@@ -95,8 +95,8 @@ export function StudentDashboard({
               />
             </div>
             <div>
-              <span className="text-base font-bold tracking-tight text-[#102848] block leading-none">
-                Thoothukudi Portal
+              <span className="text-sm sm:text-base font-bold tracking-tight text-[#102848] block leading-tight">
+                தொடர்ந்து படி தூத்துக்குடி
               </span>
               <span className="text-[10px] font-semibold uppercase tracking-wider text-blue-700 mt-0.5 block">
                 Student Scorecard
